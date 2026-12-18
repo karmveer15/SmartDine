@@ -1,0 +1,82 @@
+.table-info {
+  text-align: center;
+  background: #e5f1e7;
+  padding: 25px;
+  margin: 25px 7%;
+  border-radius: 12px;
+}
+
+.table-info p {
+  color: #38845a;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.table-info h2 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.table-info span {
+  color: #68736b;
+}
+
+.qr-section {
+  padding: 50px 7%;
+  background: #fff;
+}
+
+.qr-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.qr-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.qr-card h3 {
+  color: #26352b;
+}
+
+.qr-card p {
+  font-weight: bold;
+  color: #38845a;
+}
+
+.qr-card a {
+  color: #28764b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cart-table-number {
+  color: #38845a;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .qr-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .table-info {
+    margin: 20px 5%;
+  }
+}
+
+@media (max-width: 450px) {
+  .qr-grid {
+    grid-template-columns: 1fr;
+  }
+}
